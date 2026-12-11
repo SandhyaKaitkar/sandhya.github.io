@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Sandhya Kaitkar – Software Engineer</title>
+  <title>Sandhya Kaitkar – AI Solutions Engineer · LLM Applications &amp; Python Backend</title>
+  <meta name="description" content="Sandhya Kaitkar – AI-focused Python engineer in Bengaluru. Production LLM document-processing systems, Claude Code agents, MCP servers and LLM evaluation."/>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
   <style>
     :root {
@@ -152,8 +153,8 @@
     <div class="hero-text">
       <div class="hero-badge">✦ Open to opportunities</div>
       <h1>Sandhya Kaitkar</h1>
-      <h2>Software Engineer · Backend &amp; AI</h2>
-      <p>2+ years building scalable backend systems, AI-driven automation, and customer-focused solutions using Python, Django, Docker, and LLMs.</p>
+      <h2>AI Solutions Engineer · LLM Applications &amp; Agents · Python Backend</h2>
+      <p>3+ years running production LLM document-processing systems for logistics, manufacturing and finance clients: evaluation harnesses, Claude Code agents, MCP servers and reliable Python backends.</p>
       <div class="hero-btns">
         <a href="#contact" class="btn btn-primary">Get In Touch</a>
         <a href="#projects" class="btn btn-outline">View My Work</a>
@@ -171,9 +172,9 @@
     <div class="section-title">About Me</div>
     <div class="about-grid">
       <div class="about-text">
-        <p>I'm a dynamic Customer Success Engineer and Python Developer (AI) with 2+ years of experience building and deploying scalable backend systems, AI-driven automation, and customer-focused solutions.</p>
-        <p>Skilled in Python, Django, Flask, REST APIs, Docker, and cloud platforms (AWS, GCP) with a strong grasp of LLMs (OpenAI GPT, LangChain) and NLP pipelines.</p>
-        <p>Passionate about combining AI innovation with engineering excellence to drive business value and operational efficiency.</p>
+        <p>I'm an AI-focused Python engineer with 3+ years running production LLM document-processing (IDP) systems for clients in the US, New Zealand and Greece. Today I own 25+ of my company's 55+ live instances.</p>
+        <p>I make LLMs reliable in production. I build evaluation harnesses that compare production ground truth with model output and use them to decide go-live (classification accuracy from 79.2% to 99.0%, auto-publish from 85.7% to 91.4%). I also build agents and tools: a 9-skill Claude Code agent suite and a 7-tool FastAPI MCP server.</p>
+        <p>I trace LLM hallucinations to the code level, have run 3 company-wide model retirements, and build monitoring and self-repair so issues are fixed before clients notice. Customer First Award, 2026.</p>
         <span class="open-badge">🟢 Open to work</span>
       </div>
       <div>
@@ -202,15 +203,24 @@
           <span class="exp-company">Deep Cognition</span>
           <span class="exp-period">Feb 2025 – Present</span>
         </div>
-        <div class="exp-role">Customer Success Engineer</div>
+        <div class="exp-role">Customer Success Engineer (Technical Solutions &amp; AI)</div>
         <div class="exp-location">📍 Bengaluru, KA</div>
+        <div class="exp-location"><em>Since Mar 2026: technical solutions ownership of production AI instances</em></div>
         <ul>
-          <li>Automated end-to-end client billing through MCP — integrating data extraction, contract parsing, and invoice generation, cutting manual work by 99%.</li>
-          <li>Designed zero-downtime upgrade procedures ensuring 99.9% system uptime during production releases.</li>
-          <li>Leveraged AI tools (ChatGPT-5, Claude Code, Windsurf) for documentation, testing, and automation, boosting delivery speed by 25%.</li>
-          <li>Collaborated with clients across US, Greece, and South Africa to troubleshoot, integrate, and deploy tailored solutions.</li>
-          <li>Developed and deployed REST APIs and adaptive pipelines, reducing manual intervention and improving workflow efficiency.</li>
-          <li>Supported CI/CD and DevOps practices using Python, Docker, and Git.</li>
+          <li>Own 25+ of 55+ live AI document-processing instances, including the partner account with the 2nd-highest processing volume (26 instances). Single technical contact for clients in Greece, New Zealand and the US.</li>
+          <li>Built a 9-skill Claude Code agent suite (router plus specialists) that diagnoses why documents fail checks or auto-publish and stages each fix as a reviewable diff, with live systems read-only by default.</li>
+          <li>Fixed LLM header-field hallucination at the source by patching the AI engine to take each field only from the segment where its text actually appears.</li>
+          <li>Built the evaluation harness for enterprise upgrades: classification 79.2% → 99.0%, auto-publish 85.7% → 91.4%, header/line-item accuracy 97.3% / 98.8% before go-live.</li>
+          <li>Raised line-item accuracy from 90.1% to 93.2% with post-processing alone, and to 96.3% on the new engine. On a second upgrade, raised accuracy from 61.7% to 80.7% in two weeks.</li>
+          <li>Ran 3 LLM model retirements (Sonnet 3.7, Sonnet 4.0, GPT-4) across all production servers, choosing Haiku or Sonnet per task, and recovered 1,000+ misclassified documents in one run.</li>
+          <li>Built proactive monitoring and cron-based self-repair, and deployed 15+ client instances end to end.</li>
+        </ul>
+        <div class="exp-location"><em>Feb 2025 – Feb 2026: backend &amp; AI automation</em></div>
+        <ul>
+          <li>Designed and shipped a FastAPI MCP server with 7 tools (usage reports, invoices from contract PDFs, invoice emailing, job status). It runs from an LLM chat client and on cron, and removed all manual reporting work for 35+ instances.</li>
+          <li>Built Claude-powered invoice generation: contract PDF → Markdown → Google Sheets → Claude → branded HTML-to-PDF invoice.</li>
+          <li>Led the company-wide LLM backend migration from GPT-4 to Claude Sonnet across all live instances, with parallel rollouts and accuracy checks.</li>
+          <li>Supported the largest partner account as it grew from 13 to 35+ projects. Fixed recurring outages at the root and handled SSH-key audits, SSL renewals and RBAC testing.</li>
         </ul>
       </div>
 
@@ -219,14 +229,13 @@
           <span class="exp-company">Deep Cognition</span>
           <span class="exp-period">Feb 2024 – Jan 2025</span>
         </div>
-        <div class="exp-role">Associate Support Engineer</div>
+        <div class="exp-role">Associate Support Engineer (Python &amp; Backend)</div>
         <div class="exp-location">📍 Bengaluru, KA</div>
         <ul>
-          <li>Developed custom Python-based backend solutions for multiple clients using FastAPI and Django.</li>
-          <li>Optimized legacy codebases with ML-driven insights, reducing bug density and improving system reliability.</li>
-          <li>Collaborated with stakeholders on NLP-based features and AI automation requirements.</li>
-          <li>Debugged, tested, and resolved production issues using Python, Docker, Linux, and Git.</li>
-          <li>Contributed to AI-integrated solutions, automating repetitive support tasks and enhancing productivity.</li>
+          <li>Main technical contact for the Utilize partnership, from its first deployments until it grew to 35+ projects.</li>
+          <li>Built Python automation that runs daily: reprocessing 50–200 failed documents a day, hint generation, accuracy reports and page-count billing.</li>
+          <li>Wrote validation checks (Net/Gross Weight, Invoice Total/Subtotal) and rewrote HS-code mapping for supplier, importer and product combinations.</li>
+          <li>Ran GCP → OVH/Databricks migrations for 6+ clients with integrity checks, and wrote the troubleshooting playbook that became the standard go-live checklist.</li>
         </ul>
       </div>
 
@@ -238,10 +247,8 @@
         <div class="exp-role">Software Intern</div>
         <div class="exp-location">📍 Bengaluru, KA</div>
         <ul>
-          <li>Enhanced model reliability through text preprocessing, data cleaning, and lemmatization.</li>
-          <li>Conducted testing and debugging of new features to ensure high performance and security.</li>
-          <li>Assisted in developing backend solutions using Python, Django, and FastAPI.</li>
-          <li>Gained hands-on experience in CI/CD workflows, code reviews, and production deployments.</li>
+          <li>Built test-automation scripts that score AI output against ground truth with fuzzy matching (key-value and line-item accuracy reports).</li>
+          <li>Ran pre-sales POC accuracy tests for 6+ logistics prospects. The reports supported each client's go/no-go decision.</li>
         </ul>
       </div>
 
@@ -256,30 +263,43 @@
     <div class="projects-grid">
 
       <div class="project-card">
+        <div class="project-name">FastPass Triage – Claude Code Agent Suite</div>
+        <div class="project-desc">A router skill plus 8 specialists that diagnose why AI document-processing tasks fail: they fetch evidence, classify the failure (OCR, LLM extraction, business rule, normalization or value check) and end with a staged fix or an honest "no fix available" verdict. Read-only access to live systems; fixes are staged as diffs.</div>
+        <div class="project-tags">
+          <span class="tag">Claude Code</span><span class="tag">Python</span><span class="tag">AI Agents</span><span class="tag">NocoDB API</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-name">Automated Billing &amp; Reporting MCP Server</div>
+        <div class="project-desc">Production MCP server with 7 tools: usage-report CSVs, invoices from contract PDFs, invoice emailing and background job status. Produces monthly reports for 35+ instances and Claude-generated branded invoices, delivered by cron or from an LLM chat client.</div>
+        <div class="project-tags">
+          <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">MCP</span><span class="tag">Claude API</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-name">LLM Evaluation &amp; Upgrade Benchmarking Harness</div>
+        <div class="project-desc">Pulls production ground truth and upgrade API responses, then reports header, line-item, splitter and auto-publish accuracy with per-supplier failure breakdowns. Used to decide go-live for two enterprise upgrades (classification 79.2% → 99.0%).</div>
+        <div class="project-tags">
+          <span class="tag">Python</span><span class="tag">pandas</span><span class="tag">LLM Evals</span><span class="tag">Claude Code</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-name">Monitoring &amp; Automatic Self-Repair</div>
+        <div class="project-desc">Alerts for down instances, stuck queues and disk/RAM above 95% across 25+ instances, plus cron jobs that restart containers and clean storage, so issues are fixed before clients report them.</div>
+        <div class="project-tags">
+          <span class="tag">Python</span><span class="tag">Docker</span><span class="tag">Cron</span><span class="tag">UptimeKuma</span>
+        </div>
+      </div>
+
+      <div class="project-card">
         <div class="project-name">eCommerce Site</div>
-        <div class="project-desc">Full-featured online shopping platform with product listing, search, user profiles, order management, and payment tracking built with Django and SQLite.</div>
+        <div class="project-desc">Online shopping platform with product listing, search, user profiles, order management and order tracking, built with Django and SQLite.</div>
         <div class="project-tags">
           <span class="tag">Python</span><span class="tag">Django</span><span class="tag">Bootstrap</span><span class="tag">SQLite</span>
         </div>
-        <a class="project-link" href="https://github.com/SandhyaKaitkar" target="_blank">View on GitHub →</a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-name">MCP Billing Automation</div>
-        <div class="project-desc">Automated end-to-end client billing pipeline using MCP — data extraction, contract parsing, and invoice generation. Reduced manual work by 99%.</div>
-        <div class="project-tags">
-          <span class="tag">Python</span><span class="tag">MCP</span><span class="tag">AI Automation</span><span class="tag">REST API</span>
-        </div>
-        <a class="project-link" href="https://github.com/SandhyaKaitkar" target="_blank">View on GitHub →</a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-name">NLP & AI Pipelines</div>
-        <div class="project-desc">LangChain-powered AI workflows and OpenAI GPT integrations for enterprise clients, enabling intelligent automation of support and data processing tasks.</div>
-        <div class="project-tags">
-          <span class="tag">LangChain</span><span class="tag">OpenAI</span><span class="tag">NLP</span><span class="tag">Python</span>
-        </div>
-        <a class="project-link" href="https://github.com/SandhyaKaitkar" target="_blank">View on GitHub →</a>
       </div>
 
     </div>
@@ -292,54 +312,56 @@
     <div class="section-title">Skills &amp; Expertise</div>
     <div class="skills-grid">
       <div class="skill-group">
-        <h4>Programming &amp; Frameworks</h4>
+        <h4>LLM &amp; Agents</h4>
         <ul>
-          <li>Python, JavaScript, Shell Scripting</li>
-          <li>Django, FastAPI, Flask</li>
-          <li>REST APIs &amp; Microservices</li>
-          <li>WordPress</li>
+          <li>Claude (Anthropic API: Sonnet, Haiku), OpenAI GPT</li>
+          <li>Claude Code (custom skills, agentic workflows)</li>
+          <li>MCP servers &amp; tool design, function calling</li>
+          <li>Prompt engineering, structured output, model migration</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h4>AI &amp; ML</h4>
+        <h4>Evals &amp; Quality</h4>
         <ul>
-          <li>OpenAI GPT, Claude</li>
-          <li>LangChain, RAG</li>
-          <li>NLP &amp; Prompt Engineering</li>
-          <li>AI Automation</li>
+          <li>Ground-truth evaluation harnesses</li>
+          <li>Field / line-item / classification accuracy</li>
+          <li>Regression testing across model versions</li>
+          <li>Hallucination root-cause analysis, guardrails</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h4>DevOps &amp; Cloud</h4>
+        <h4>Document AI</h4>
         <ul>
-          <li>Docker, Kubernetes</li>
-          <li>Git, GitLab, GitHub Actions</li>
-          <li>AWS, GCP</li>
-          <li>CI/CD, Nginx, Gunicorn</li>
+          <li>OCR (Google Vision), classification &amp; splitting</li>
+          <li>Extraction tuning, few-shot document hints</li>
+          <li>Business rules, normalization, value mapping</li>
+          <li>PDF-to-Markdown, HTML-to-PDF</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h4>Databases</h4>
+        <h4>Languages &amp; APIs</h4>
         <ul>
-          <li>PostgreSQL, MySQL</li>
-          <li>MongoDB, SQLite</li>
-          <li>Pandas, NumPy</li>
+          <li>Python, Bash, SQL, JavaScript</li>
+          <li>FastAPI, Django, REST APIs, Webhooks</li>
+          <li>IMAP/SMTP, SFTP, CargoWise (XML e-adaptor)</li>
+          <li>Zoho, Google Sheets API</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h4>Testing &amp; Automation</h4>
+        <h4>Data &amp; Infra</h4>
         <ul>
-          <li>Pytest, Selenium</li>
-          <li>Unit Testing, API Testing</li>
-          <li>Jira, Zoho</li>
+          <li>PostgreSQL, MySQL, Redis, NocoDB</li>
+          <li>Docker, Docker Compose, Linux, Nginx</li>
+          <li>Git, GitLab CI/CD, Supervisor, Cron</li>
+          <li>GCP, OVH, Databricks, multi-tenant deployment</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h4>System &amp; Tools</h4>
+        <h4>Currently Learning</h4>
         <ul>
-          <li>Linux/Ubuntu, Bash Scripting</li>
-          <li>Technical Documentation</li>
-          <li>Code Reviews</li>
+          <li>RAG, embeddings &amp; vector search</li>
+          <li>LLM eval frameworks</li>
+          <li>Multi-agent systems, LLMOps</li>
         </ul>
       </div>
     </div>
@@ -349,21 +371,35 @@
 <section id="education">
   <div class="section-inner">
     <div class="section-label">Academic</div>
-    <div class="section-title">Education</div>
+    <div class="section-title">Education &amp; Awards</div>
     <div class="edu-grid">
       <div class="edu-card">
         <div>
           <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
-          <div class="edu-school">K.L.S B.C.A. College Haliyal, Dharwad</div>
+          <div class="edu-school">KLS BCA College Haliyal, Dharwad University</div>
         </div>
         <span class="edu-year">2017 – 2020</span>
       </div>
       <div class="edu-card">
         <div>
-          <div class="edu-degree">Python Full Stack Developer</div>
-          <div class="edu-school">Professional Certification Course</div>
+          <div class="edu-degree">Python Full Stack Development</div>
+          <div class="edu-school">PySpiders, Bengaluru (certified training program)</div>
         </div>
-        <span class="edu-year">Jul 2022 – Jan 2023</span>
+        <span class="edu-year">2022</span>
+      </div>
+      <div class="edu-card">
+        <div>
+          <div class="edu-degree">Customer First Award</div>
+          <div class="edu-school">Deep Cognition</div>
+        </div>
+        <span class="edu-year">Jan 2026</span>
+      </div>
+      <div class="edu-card">
+        <div>
+          <div class="edu-degree">Teamwork Award</div>
+          <div class="edu-school">Deep Cognition</div>
+        </div>
+        <span class="edu-year">Jan 2025</span>
       </div>
     </div>
   </div>
@@ -374,15 +410,15 @@
     <div class="section-label">Let's connect</div>
     <div class="section-title">Get In Touch</div>
     <div class="contact-card">
-      <p>I'm open to backend and AI engineering roles. Feel free to reach out — I'd love to connect!</p>
+      <p>I'm open to AI Engineer, Applied AI / Forward Deployed Engineer, AI Solutions Engineer and Python Backend roles in Bengaluru. Feel free to reach out, I'd love to connect!</p>
       <div class="contact-methods">
         <a class="contact-method" href="mailto:sandhyakaitkar1999@gmail.com">
           <span class="cm-icon">📧</span>
           <div><div class="cm-label">Email</div><div class="cm-value">sandhyakaitkar1999@gmail.com</div></div>
         </a>
-        <a class="contact-method" href="tel:+917483900231">
+        <a class="contact-method" href="tel:+919901304597">
           <span class="cm-icon">📱</span>
-          <div><div class="cm-label">Phone</div><div class="cm-value">+91 7483900231</div></div>
+          <div><div class="cm-label">Phone</div><div class="cm-value">+91 9901304597</div></div>
         </a>
         <a class="contact-method" href="https://github.com/SandhyaKaitkar" target="_blank">
           <span class="cm-icon">⚙</span>

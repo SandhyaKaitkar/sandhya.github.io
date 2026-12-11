@@ -1,2 +1,2 @@
 # sandhya.github.io
-Aspiring Backend Developer and AI Engineer with hands-on experience in Python, automation, Docker, and AI integrations. Showcasing projects, problem-solving skills, and real-world implementations.
+Portfolio of Sandhya Kaitkar: AI-focused Python engineer working on production LLM document-processing systems, Claude Code agents, MCP servers and LLM evaluation.
